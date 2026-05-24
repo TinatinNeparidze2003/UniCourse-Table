@@ -1,0 +1,16 @@
+*{
+  padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+}
+table {
+    border: 1px solid black;
+    border-spacing: 5px; 
+    width: 30%;
+    margin: 50px auto 
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 15px 25px; 
+}
